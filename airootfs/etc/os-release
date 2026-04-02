@@ -1,0 +1,9 @@
+NAME="MengXiOS Rolling"
+PRETTY_NAME="MengXiOS Rolling"
+ID=mengxios
+BUILD_ID=rolling
+ANSI_COLOR="38;2;23;147;209"
+HOME_URL="http://zhsoft.tech/"
+LOGO=linux
+IMAGE_ID=MengXiOS-Rolling
+IMAGE_VERSION=2026.03.13
